@@ -1,0 +1,5 @@
+{
+  "name": "AI Court of Opinions",
+  "description": "A structured reasoning engine that evaluates personal dilemmas as if they are legal cases, presenting arguments for and against, and an optional judge's verdict.",
+  "requestFramePermissions": []
+}
